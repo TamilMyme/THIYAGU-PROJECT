@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THIYAGU AI Smart Career &amp; Skill Recommendation Platform</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="landing">
+  <!-- Global Page Loader -->
+  <div class="page-loader">
+    <div class="loader-orbit">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <p>Launching your AI career assistant...</p>
+  </div>
+
+  <!-- Background gradient orbs -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <!-- Navbar -->
+  <header class="navbar glass-blur">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-logo">
+          <i class="fa-solid fa-brain"></i>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">THIYAGU CareerAI</span>
+          <span class="brand-subtitle">Smart Path Finder</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fa-regular fa-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="register.html" class="btn btn-primary">Get Started</a>
+        <button class="icon-btn nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content" data-animate="fade-up">
+          <div class="badge">
+            <span class="pulse-dot"></span>
+            Powered by AI · Final Year Project Ready
+          </div>
+          <h1 class="hero-title">
+            Design your <span class="gradient-text">smart career path</span> with AI.
+          </h1>
+          <p class="hero-subtitle">
+            CareerAI analyzes your skills, interests, and market trends to recommend
+            the most relevant career paths, skills to learn next, and personalized learning roadmaps.
+          </p>
+
+          <div class="hero-actions">
+            <a href="register.html" class="btn btn-primary btn-lg">
+              <span>Start Free Assessment</span>
+              <i class="fa-solid fa-arrow-right-long"></i>
+            </a>
+            <button class="btn btn-ghost" id="scrollToHow">
+              <i class="fa-regular fa-circle-play"></i>
+              <span>See how it works</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card glass-blur">
+              <span class="metric-label">Students guided</span>
+              <span class="metric-value counter" data-target="12480">0</span>
+            </div>
+            <div class="metric-card glass-blur">
+              <span class="metric-label">Career paths mapped</span>
+              <span class="metric-value counter" data-target="328">0</span>
+            </div>
+            <div class="metric-card glass-blur">
+              <span class="metric-label">Avg. satisfaction</span>
+              <span class="metric-value"><span class="counter" data-target="96">0</span>%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-animate="fade-left">
+          <div class="hero-card glass-blur floating-card">
+            <div class="hero-card-header">
+              <span class="status-dot live"></span>
+              <span>Real-time Career Match</span>
+              <i class="fa-solid fa-sparkles"></i>
+            </div>
+            <div class="hero-card-body">
+              <div class="skill-row">
+                <span class="skill-name">AI &amp; Machine Learning</span>
+                <div class="skill-bar">
+                  <span class="skill-progress" style="--progress: 78%"></span>
+                </div>
+                <span class="skill-score">78%</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Full Stack Development</span>
+                <div class="skill-bar">
+                  <span class="skill-progress" style="--progress: 64%"></span>
+                </div>
+                <span class="skill-score">64%</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Data Science</span>
+                <div class="skill-bar">
+                  <span class="skill-progress" style="--progress: 86%"></span>
+                </div>
+                <span class="skill-score">86%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-side-card glass-blur floating-delay" data-animate="fade-up">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            <div>
+              <h3>Skill Gap Analyzer</h3>
+              <p>Understand exactly which skills move you to your dream job.</p>
+            </div>
+          </div>
+
+          <div class="hero-badge glass-blur">
+            <i class="fa-solid fa-shield-halved"></i>
+            Trusted by colleges for final year projects
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section-header" data-animate="fade-up">
+          <span class="section-kicker">Why choose CareerAI?</span>
+          <h2>Smarter recommendations for your future.</h2>
+          <p>Move beyond generic advice. Get a personalized, data-backed map for your career growth.</p>
+        </header>
+
+        <div class="grid features-grid">
+          <article class="feature-card glass-blur" data-animate="fade-up">
+            <div class="feature-icon">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <h3>AI-Powered Insights</h3>
+            <p>Our recommendation engine analyzes your skills, interests, and industry demand in real time.</p>
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-circle-check"></i>Dynamic career matching</li>
+              <li><i class="fa-solid fa-circle-check"></i>Skill gap detection</li>
+              <li><i class="fa-solid fa-circle-check"></i>Learning roadmap</li>
+            </ul>
+          </article>
+
+          <article class="feature-card glass-blur" data-animate="fade-up" data-animate-delay="0.1">
+            <div class="feature-icon">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <h3>Skill Graph Mapping</h3>
+            <p>Visualize how your skills connect across different career paths and industries.</p>
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-circle-check"></i>Interactive dashboards</li>
+              <li><i class="fa-solid fa-circle-check"></i>Progress tracking</li>
+              <li><i class="fa-solid fa-circle-check"></i>Milestone alerts</li>
+            </ul>
+          </article>
+
+          <article class="feature-card glass-blur" data-animate="fade-up" data-animate-delay="0.2">
+            <div class="feature-icon">
+              <i class="fa-solid fa-user-graduate"></i>
+            </div>
+            <h3>Student-First Design</h3>
+            <p>Built for final year students and early professionals to showcase as a premium portfolio project.</p>
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-circle-check"></i>Modern SaaS UI</li>
+              <li><i class="fa-solid fa-circle-check"></i>Mobile-first</li>
+              <li><i class="fa-solid fa-circle-check"></i>Production-ready</li>
+            </ul>
+          </article>
+
+          <article class="feature-card glass-blur" data-animate="fade-up" data-animate-delay="0.3">
+            <div class="feature-icon">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <h3>Real-world Ready</h3>
+            <p>Designed like a startup product so your project feels like a real deployable platform.</p>
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-circle-check"></i>Scalable UI</li>
+              <li><i class="fa-solid fa-circle-check"></i>Reusable components</li>
+              <li><i class="fa-solid fa-circle-check"></i>Clean codebase</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div class="about-media" data-animate="fade-right">
+          <div class="about-card glass-blur">
+            <h3>Built for Final Year Impact</h3>
+            <p>
+              This platform is engineered to be a showpiece project: visually premium, technically sound,
+              and ready to demonstrate in viva, reviews, and interviews.
+            </p>
+            <div class="about-stats">
+              <div class="about-stat">
+                <span class="label">Pages</span>
+                <span class="value">5+</span>
+              </div>
+              <div class="about-stat">
+                <span class="label">Components</span>
+                <span class="value">20+</span>
+              </div>
+              <div class="about-stat">
+                <span class="label">Animations</span>
+                <span class="value">30+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content" data-animate="fade-left">
+          <span class="section-kicker">About the platform</span>
+          <h2>From confusion to clarity in a few clicks.</h2>
+          <p>
+            Instead of scrolling endless job boards or watching random tutorials,
+            CareerAI shows you a curated, structured journey from where you are today to where you want to be.
+          </p>
+          <div class="about-points">
+            <div class="about-point">
+              <i class="fa-solid fa-square-poll-vertical"></i>
+              <div>
+                <h3>360° Skill Snapshot</h3>
+                <p>Capture your technical, soft, and domain skills in one coherent profile.</p>
+              </div>
+            </div>
+            <div class="about-point">
+              <i class="fa-solid fa-route"></i>
+              <div>
+                <h3>Guided Career Routes</h3>
+                <p>Follow predefined AI-generated paths or tweak them to match your preferences.</p>
+              </div>
+            </div>
+            <div class="about-point">
+              <i class="fa-solid fa-file-circle-check"></i>
+              <div>
+                <h3>Viva-Ready Documentation</h3>
+                <p>Clearly separated frontend logic, comments, and structure for easy explanation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works Section -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <header class="section-header" data-animate="fade-up">
+          <span class="section-kicker">How it works</span>
+          <h2>Three simple steps to discover your best path.</h2>
+        </header>
+
+        <div class="grid steps-grid">
+          <div class="step-card glass-blur" data-animate="fade-up">
+            <div class="step-number">1</div>
+            <div class="step-icon">
+              <i class="fa-solid fa-clipboard-question"></i>
+            </div>
+            <h3>Tell us about yourself</h3>
+            <p>Enter your skills, interests, preferred domains, and academic background.</p>
+          </div>
+          <div class="step-card glass-blur" data-animate="fade-up" data-animate-delay="0.1">
+            <div class="step-number">2</div>
+            <div class="step-icon">
+              <i class="fa-solid fa-square-root-variable"></i>
+            </div>
+            <h3>AI analyses your profile</h3>
+            <p>Our engine compares your profile with real-world job skills and trends.</p>
+          </div>
+          <div class="step-card glass-blur" data-animate="fade-up" data-animate-delay="0.2">
+            <div class="step-number">3</div>
+            <div class="step-icon">
+              <i class="fa-solid fa-compass-drafting"></i>
+            </div>
+            <h3>Get your roadmap</h3>
+            <p>Receive career paths, skills to learn, and curated resources—all in one dashboard.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Slider -->
+    <section class="section section-alt" id="testimonials">
+      <div class="container">
+        <header class="section-header" data-animate="fade-up">
+          <span class="section-kicker">Testimonials</span>
+          <h2>Students and mentors love this project.</h2>
+        </header>
+
+        <div class="testimonials-wrapper glass-blur" data-animate="fade-up">
+          <div class="testimonials-slider" id="testimonialsSlider">
+            <article class="testimonial-slide active">
+              <p class="testimonial-quote">
+                “This looks like a real startup product. The UI, animations, and flow are stellar for a final year project.”
+              </p>
+              <div class="testimonial-meta">
+                <div class="avatar">
+                  <span>RK</span>
+                </div>
+                <div>
+                  <h3>Dr. R. Kumar</h3>
+                  <span>Project Guide · CSE Department</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-slide">
+              <p class="testimonial-quote">
+                “CareerAI helped me understand which skills to focus on for data science roles. The dashboard is incredibly
+                intuitive.”
+              </p>
+              <div class="testimonial-meta">
+                <div class="avatar">
+                  <span>AP</span>
+                </div>
+                <div>
+                  <h3>Ananya Patel</h3>
+                  <span>Final Year · B.Tech IT</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-slide">
+              <p class="testimonial-quote">
+                “As a recruiter, I wish more students showcased projects like this—clean, clear, and job-relevant.”
+              </p>
+              <div class="testimonial-meta">
+                <div class="avatar">
+                  <span>MS</span>
+                </div>
+                <div>
+                  <h3>Mahesh Singh</h3>
+                  <span>Talent Partner · TechHiring</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="testimonials-controls">
+            <button class="icon-btn" id="testimonialPrev" aria-label="Previous testimonial">
+              <i class="fa-solid fa-arrow-left"></i>
+            </button>
+            <div class="dots" id="testimonialDots"></div>
+            <button class="icon-btn" id="testimonialNext" aria-label="Next testimonial">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="brand-logo">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">CareerAI</span>
+            <span class="brand-subtitle">Smart Path Finder</span>
+          </div>
+        </div>
+        <p>AI-powered career &amp; skill recommendation platform designed as a premium final year project.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#testimonials">Testimonials</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Account</h4>
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Connect</h4>
+        <div class="footer-socials">
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="yearSpan"></span> THIYAGU CareerAI. Built as a final year project UI.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
+

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recommendations · CareerAI</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body data-page="recommendations">
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar glass-blur" id="sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="brand">
+          <div class="brand-logo">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">CareerAI</span>
+            <span class="brand-subtitle">Dashboard</span>
+          </div>
+        </a>
+        <button class="icon-btn sidebar-toggle" id="sidebarToggle" aria-label="Collapse sidebar">
+          <i class="fa-solid fa-angles-left"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="sidebar-link">
+          <i class="fa-solid fa-gauge-high"></i>
+          <span>Overview</span>
+        </a>
+        <a href="recommendations.html" class="sidebar-link active">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <span>Recommendations</span>
+        </a>
+        <a href="learning-path.html" class="sidebar-link">
+          <i class="fa-solid fa-book-open-reader"></i>
+          <span>Learning Path</span>
+        </a>
+        <a href="job-matches.html" class="sidebar-link">
+          <i class="fa-solid fa-briefcase"></i>
+          <span>Job Matches</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-status">
+          <span class="status-dot"></span>
+          <span>AI engine active</span>
+        </div>
+        <button class="btn btn-ghost btn-small" id="sidebarLogout2">
+          <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          <span>Logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <div class="main">
+      <header class="topbar glass-blur">
+        <button class="icon-btn only-mobile" id="mobileSidebarToggle" aria-label="Toggle sidebar">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+
+        <div class="topbar-title">
+          <h1>AI Recommendations</h1>
+          <p>Fine-tune your inputs to get tailored career and skill suggestions.</p>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="icon-btn" id="recThemeToggle" aria-label="Toggle dark mode">
+            <i class="fa-regular fa-moon"></i>
+          </button>
+          <button class="icon-btn">
+            <i class="fa-regular fa-bell"></i>
+          </button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <!-- Filters & Form -->
+        <section class="section-sm grid rec-grid">
+          <article class="glass-blur rec-form-card" data-animate="fade-right">
+            <header class="rec-header">
+              <h2>Input your profile</h2>
+              <p>The more specific you are, the sharper your recommendations.</p>
+            </header>
+
+            <form id="recForm" class="rec-form" novalidate>
+              <div class="field-group">
+                <label for="skillsInput">Primary skills</label>
+                <textarea id="skillsInput" rows="3" placeholder="E.g., Python, React, SQL, Communication" required></textarea>
+                <p class="field-error" data-error-for="skillsInput"></p>
+              </div>
+
+              <div class="field-group">
+                <label for="domainSelect">Preferred domain</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-sitemap input-icon"></i>
+                  <select id="domainSelect">
+                    <option value="">Select a domain</option>
+                    <option value="ai">AI &amp; Machine Learning</option>
+                    <option value="data">Data Science &amp; Analytics</option>
+                    <option value="fullstack">Full Stack Development</option>
+                    <option value="cloud">Cloud &amp; DevOps</option>
+                    <option value="cyber">Cyber Security</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="experienceSelect">Experience level</label>
+                <div class="input-wrapper">
+                  <i class="fa-regular fa-circle-user input-icon"></i>
+                  <select id="experienceSelect">
+                    <option value="">Select level</option>
+                    <option value="student">Student / Fresher</option>
+                    <option value="junior">Junior (0–2 years)</option>
+                    <option value="mid">Mid-level (2–5 years)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="locationSelect">Preferred location</label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-location-dot input-icon"></i>
+                  <select id="locationSelect">
+                    <option value="">Any</option>
+                    <option value="remote">Remote</option>
+                    <option value="metro">Metro cities</option>
+                    <option value="global">Global</option>
+                  </select>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span class="btn-label">Generate recommendations</span>
+                <span class="btn-spinner"></span>
+              </button>
+            </form>
+          </article>
+
+          <!-- Results -->
+          <article class="glass-blur rec-results-card" data-animate="fade-left">
+            <header class="rec-header">
+              <h2>Results</h2>
+              <p>AI-generated roles and skills based on your profile.</p>
+            </header>
+
+            <div class="rec-results" id="recResults">
+              <p class="placeholder">
+                Fill in your profile on the left and click <strong>Generate recommendations</strong> to see suggestions here.
+              </p>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal for detailed view -->
+  <div class="modal-overlay" id="recModal">
+    <div class="modal glass-blur">
+      <button class="icon-btn modal-close" id="modalClose" aria-label="Close details">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-content">
+        <h2 id="modalTitle">Role Details</h2>
+        <p id="modalSubtitle"></p>
+
+        <div class="modal-section">
+          <h3>Core skills</h3>
+          <ul id="modalSkills" class="chip-list"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h3>Recommended next steps</h3>
+          <ol id="modalSteps" class="steps-list"></ol>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-outline" id="modalClose2">Close</button>
+          <button class="btn btn-primary">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <span>View learning path</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
+
